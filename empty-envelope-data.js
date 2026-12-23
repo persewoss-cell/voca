@@ -38,4 +38,27 @@ const EMPTY_ENVELOPE_VOCAB_DATA = [
   // ===== Chapter 3 =====
   { chapter: "Chapter 3", word: "stained", pos: "형용사", meaning: "얼룩진", example: "His fingers and mouth were stained purple." },
   { chapter: "Chapter 3", word: "knelt", pos: "동사", meaning: "무릎을 꿇었다", example: "Dink knelt down next to Nate.", base: { word: "kneel", meaning: "무릎을 꿇다", form: "과거형" } },
+  { chapter: "Chapter 3", word: "examining", pos: "동사", meaning: "살펴보는", example: "'It's okay, Natie,' Dink said, examining the envelopes for purple smudges.", base: { word: "examine", meaning: "살펴보다", form: "현재분사형(-ing)" } },
+  { chapter: "Chapter 3", word: "smudges", pos: "명사", meaning: "얼룩들", example: "'It's okay, Natie,' Dink said, examining the envelopes for purple smudges.", base: { word: "smudge", meaning: "얼룩", form: "복수형" } },
+  { chapter: "Chapter 3", word: "stains", pos: "명사", meaning: "얼룩들", example: "When he looked for more purple stains, he noticed the return address again.", base: { word: "stain", meaning: "얼룩", form: "복수형" } },
+  { chapter: "Chapter 3", word: "laid", pos: "동사", meaning: "놓았다", example: "Dink laid the envelopes in a row on the kitchen table.", base: { word: "lay", meaning: "놓다", form: "과거형" } },
+  { chapter: "Chapter 3", word: "dated", pos: "동사", meaning: "날짜가 적힌", example: "'The letters are all dated last week.'", base: { word: "date", meaning: "날짜를 적다", form: "과거분사형" } },
+  { chapter: "Chapter 3", word: "spilled", pos: "동사", meaning: "엎질렀다", example: "Then he carefully spilled a small puddle of milk on the writing.", base: { word: "spill", meaning: "엎지르다", form: "과거형" } },
+  { chapter: "Chapter 3", word: "sec", pos: "명사", meaning: "잠깐(초, second의 준말)", example: "'Wait a sec.'" },
+  { chapter: "Chapter 3", word: "smeared", pos: "동사", meaning: "문질러 발랐다", example: "Josh smeared the milk around with his finger.", base: { word: "smear", meaning: "문질러 바르다", form: "과거형" } },
+  { chapter: "Chapter 3", word: "hunched", pos: "동사", meaning: "몸을 구부렸다", example: "They all hunched over the letter.", base: { word: "hunch", meaning: "몸을 구부리다", form: "과거형" } },
+  { chapter: "Chapter 3", word: "blotch", pos: "명사", meaning: "얼룩", example: "But now there was a wet, milky blotch over some of the words." },
+  { chapter: "Chapter 3", word: "pinholes", pos: "명사", meaning: "작은 구멍들", example: "'There are two pinholes in the paper.'", base: { word: "pinhole", meaning: "작은 구멍", form: "복수형" } },
+  { chapter: "Chapter 3", word: "pinholes", pos: "명사", meaning: "작은 구멍들", example: "Dink jumped up and looked at the pinholes.", base: { word: "pinhole", meaning: "작은 구멍", form: "복수형" } },
+
+  // ===== Chapter 4 =====
+  { chapter: "Chapter 4", word: "examined", pos: "동사", meaning: "살펴보았다", example: "The kids examined the other two notes.", base: { word: "examine", meaning: "살펴보다", form: "과거형" } },
+  { chapter: "Chapter 4", word: "SCUBA", pos: "명사", meaning: "스쿠버(약어)", example: "'Maybe each letter stands for a word. You know, like SCUBA.'" },
+  { chapter: "Chapter 4", word: "self-contained underwater breathing apparatus", pos: "표현", meaning: "자급식 수중 호흡 장치", example: "'The letters stand for self-contained underwater breathing apparatus.'" },
+  { chapter: "Chapter 4", word: "dumb", pos: "형용사", meaning: "멍청한", example: "'Josh, how come you look so dumb, but you're really so smart?'" },
+  { chapter: "Chapter 4", word: "code", pos: "명사", meaning: "암호", example: "'Maybe it's the word envelope that's part of the code!'" },
+  { chapter: "Chapter 4", word: "arranged", pos: "동사", meaning: "정리했다", example: "Dink and Ruth Rose arranged the four notes by date.", base: { word: "arrange", meaning: "정리하다", form: "과거형" } },
+  { chapter: "Chapter 4", word: "date", pos: "명사", meaning: "날짜", example: "Dink and Ruth Rose arranged the four notes by date." },
+  { chapter: "Chapter 4", word: "rubbed", pos: "동사", meaning: "문질렀다", example: "He rubbed his fingers across the three sunflower stamps.", base: { word: "rub", meaning: "문지르다", form: "과거형" } },
+  { chapter: "Chapter 4", word: "outline", pos: "명사", meaning: "윤곽", example: "'I can see an outline!'" },
 ];
