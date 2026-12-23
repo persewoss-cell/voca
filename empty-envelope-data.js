@@ -91,4 +91,23 @@ const EMPTY_ENVELOPE_VOCAB_DATA = [
   // ===== Chapter 6 =====
   { chapter: "Chapter 6", word: "moly", pos: "감탄사", meaning: "맙소사(holy moly)", example: "'F-f-fifty thou...holy moly!' Josh squeaked." },
   { chapter: "Chapter 6", word: "Connecticut", pos: "명사", meaning: "코네티컷(주 이름)", example: "'No wonder Doris Duncan came all the way to Connecticut!' Ruth Rose said." },
+  { chapter: "Chapter 6", word: "stack", pos: "명사", meaning: "더미, 무더기", example: "The kids each took a stack." },
+  { chapter: "Chapter 6", word: "sections", pos: "명사", meaning: "섹션들, 부문들", example: "They set aside the sections they didn't want, like sports, real estate, and entertainment.", base: { word: "section", meaning: "섹션, 부문", form: "복수형" } },
+  { chapter: "Chapter 6", word: "estate", pos: "명사", meaning: "부동산", example: "They set aside the sections they didn't want, like sports, real estate, and entertainment." },
+  { chapter: "Chapter 6", word: "blurry", pos: "형용사", meaning: "흐릿한", example: "'My eyes are getting blurry,' Josh said." },
+  { chapter: "Chapter 6", word: "smudged", pos: "형용사", meaning: "얼룩진", example: "His fingers were smudged gray from ink." },
+  { chapter: "Chapter 6", word: "headline", pos: "명사", meaning: "표제, 헤드라인", example: "He pointed to a headline and read:" },
+  { chapter: "Chapter 6", word: "investigating", pos: "동사", meaning: "수사 중인", example: "New York City police are investigating.", base: { word: "investigate", meaning: "수사하다", form: "현재분사형(-ing)" } },
+  { chapter: "Chapter 6", word: "stacked", pos: "동사", meaning: "쌓았다", example: "The kids thanked Mrs. Mackleroy, stacked the newspapers, and hurried out of the library.", base: { word: "stack", meaning: "쌓다", form: "과거형" } },
+  { chapter: "Chapter 6", word: "Prove it!", pos: "표현", meaning: "증명해 봐!", example: "'If you tell Officer Fallon that she and O. Bird stole it, they'll say, 'Prove it!''" },
+  { chapter: "Chapter 6", word: "guilty", pos: "형용사", meaning: "유죄의", example: "'But how does that prove she's guilty?' Dink asked." },
+  { chapter: "Chapter 6", word: "curb", pos: "명사", meaning: "연석, 도로 경계", example: "Dink saw a dark car pull away from the curb." },
+  { chapter: "Chapter 6", word: "ducked", pos: "동사", meaning: "몸을 숙였다", example: "'Maybe he ducked down when you looked,' Josh said.", base: { word: "duck", meaning: "몸을 숙이다", form: "과거형" } },
+  { chapter: "Chapter 6", word: "hedge", pos: "명사", meaning: "산울타리", example: "The kids peered over the hedge." },
+
+  // ===== Chapter 7 =====
+  { chapter: "Chapter 7", word: "lawn", pos: "명사", meaning: "잔디밭", example: "The kids crawled across Miss Alubicky's lawn on their hands and knees." },
+  { chapter: "Chapter 7", word: "hollered", pos: "동사", meaning: "소리쳤다", example: "The man in the green suit climbed out of the car and hollered at the kids.", base: { word: "holler", meaning: "소리치다", form: "과거형" } },
+  { chapter: "Chapter 7", word: "hedge", pos: "명사", meaning: "산울타리", example: "The man shot after them, crashing through Miss Alubicky's hedge." },
+  { chapter: "Chapter 7", word: "tore", pos: "동사", meaning: "질주했다", example: "The kids tore across Eagle Lane and", base: { word: "tear", meaning: "질주하다", form: "과거형" } },
 ];
