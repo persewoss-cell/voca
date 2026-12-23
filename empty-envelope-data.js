@@ -18,4 +18,24 @@ const EMPTY_ENVELOPE_VOCAB_DATA = [
   { chapter: "Chapter 1", word: "meant", pos: "동사", meaning: "의도된", example: "'Maybe there's a clue about who they're really meant for.'", base: { word: "mean", meaning: "의도하다", form: "과거분사형" } },
   { chapter: "Chapter 1", word: "laid", pos: "동사", meaning: "놓았다", example: "Dink opened the envelopes, pulled out the four notes, and laid them side by side.", base: { word: "lay", meaning: "놓다", form: "과거형" } },
   { chapter: "Chapter 1", word: "Neptune", pos: "명사", meaning: "해왕성", example: "'Maybe they're alien kidnappers from Neptune and...'" },
+
+  // ===== Chapter 2 =====
+  { chapter: "Chapter 2", word: "Connecticut", pos: "명사", meaning: "코네티컷(주 이름)", example: "'She's in Connecticut?' Ruth Rose said. 'That's weird.'" },
+  { chapter: "Chapter 2", word: "lame", pos: "형용사", meaning: "한심한, 시시한", example: "'This is so lame,' Josh said, yawning." },
+  { chapter: "Chapter 2", word: "Connecticut", pos: "명사", meaning: "코네티컷(주 이름)", example: "'Don't you guys think it's weird that she came all the way to Connecticut just for some notes from her mom?'" },
+  { chapter: "Chapter 2", word: "jogged", pos: "동사", meaning: "조깅하듯 뛰어갔다", example: "He jogged out front to meet her.", base: { word: "jog", meaning: "조깅하듯 뛰어가다", form: "과거형" } },
+  { chapter: "Chapter 2", word: "bend", pos: "동사", meaning: "구부리다", example: "Dink had to bend his head backward to see the tall woman's face." },
+  { chapter: "Chapter 2", word: "clutching", pos: "동사", meaning: "꽉 쥐고 있는", example: "She was clutching a purse in her large, strong-looking hand.", base: { word: "clutch", meaning: "꽉 쥐다", form: "현재분사형(-ing)" } },
+  { chapter: "Chapter 2", word: "demanded", pos: "동사", meaning: "다그쳐 물었다", example: "'Well, are you the boy I talked to or not?' the woman demanded.", base: { word: "demand", meaning: "다그쳐 묻다", form: "과거형" } },
+  { chapter: "Chapter 2", word: "microwave", pos: "명사", meaning: "전자레인지", example: "She looked behind the toaster, the coffee maker, and the microwave." },
+  { chapter: "Chapter 2", word: "purse", pos: "명사", meaning: "지갑, 핸드백", example: "Doris Duncan tapped her fingers on her purse." },
+  { chapter: "Chapter 2", word: "sharp", pos: "부사", meaning: "정각에", example: "'I'll be back at six o'clock sharp,' she said." },
+  { chapter: "Chapter 2", word: "assured", pos: "동사", meaning: "안심시켰다", example: "'Don't worry, we'll find them,' Dink assured her.", base: { word: "assure", meaning: "안심시키다", form: "과거형" } },
+  { chapter: "Chapter 2", word: "neat Nelly", pos: "표현", meaning: "깔끔쟁이(결벽증 있는 사람)", example: "'My mom can find anything. She's a real neat Nelly!'" },
+  { chapter: "Chapter 2", word: "conversations", pos: "명사", meaning: "대화들", example: "'It's not polite to listen to people's conversations, Joshua,' Dink said.", base: { word: "conversation", meaning: "대화", form: "복수형" } },
+  { chapter: "Chapter 2", word: "bent", pos: "동사", meaning: "몸을 숙였다", example: "Josh bent over and sniffed the purple print.", base: { word: "bend", meaning: "몸을 숙이다", form: "과거형" } },
+
+  // ===== Chapter 3 =====
+  { chapter: "Chapter 3", word: "stained", pos: "형용사", meaning: "얼룩진", example: "His fingers and mouth were stained purple." },
+  { chapter: "Chapter 3", word: "knelt", pos: "동사", meaning: "무릎을 꿇었다", example: "Dink knelt down next to Nate.", base: { word: "kneel", meaning: "무릎을 꿇다", form: "과거형" } },
 ];
