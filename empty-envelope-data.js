@@ -1,0 +1,21 @@
+const EMPTY_ENVELOPE_VOCAB_DATA = [
+  // ===== Chapter 1 =====
+  { chapter: "Chapter 1", word: "heap", pos: "명사", meaning: "더미", example: "He leaped into the air, missed the volleyball, and fell in a heap." },
+  { chapter: "Chapter 1", word: "foolin'", pos: "동사", meaning: "장난치는 것(fooling의 구어체)", example: "'Okay, I'm through foolin' around!'" },
+  { chapter: "Chapter 1", word: "rule", pos: "동사", meaning: "지배하다, 주도하다", example: "'From now on, Josh and Dink will rule!'" },
+  { chapter: "Chapter 1", word: "received", pos: "동사", meaning: "받았다", example: "In the past week, Dink had received four other letters in blue envelopes.", base: { word: "receive", meaning: "받다", form: "과거형" } },
+  { chapter: "Chapter 1", word: "felt", pos: "동사", meaning: "손으로 더듬었다", example: "Dink ripped open the envelope and felt inside for the note." },
+  { chapter: "Chapter 1", word: "trooped", pos: "동사", meaning: "줄지어 걸어갔다", example: "The kids trooped into Dink's kitchen.", base: { word: "troop", meaning: "줄지어 걸어가다", form: "과거형" } },
+  { chapter: "Chapter 1", word: "laid", pos: "동사", meaning: "놓았다", example: "Dink pulled the other four envelopes from a drawer and laid them on the table side by side.", base: { word: "lay", meaning: "놓다", form: "과거형" } },
+  { chapter: "Chapter 1", word: "abbreviation", pos: "명사", meaning: "약어", example: "'Isn't CO the abbreviation for Colorado?'" },
+  { chapter: "Chapter 1", word: "Colorado", pos: "명사", meaning: "콜로라도(주 이름)", example: "'Isn't CO the abbreviation for Colorado?'" },
+  { chapter: "Chapter 1", word: "Connecticut", pos: "명사", meaning: "코네티컷(주 이름)", example: "'Connecticut is CT, not CO.'" },
+  { chapter: "Chapter 1", word: "zip code", pos: "표현", meaning: "우편번호", example: "'The zip code is right, but the state is wrong!'" },
+  { chapter: "Chapter 1", word: "dialed", pos: "동사", meaning: "전화를 걸었다", example: "He walked over to the phone and dialed information.", base: { word: "dial", meaning: "전화를 걸다", form: "과거형" } },
+  { chapter: "Chapter 1", word: "long-distance operator", pos: "표현", meaning: "장거리 전화 교환원", example: "He asked the long-distance operator for O. Bird's number." },
+  { chapter: "Chapter 1", word: "Connecticut", pos: "명사", meaning: "코네티컷(주 이름)", example: "'In Green Lawn, Connecticut,' Dink said." },
+  { chapter: "Chapter 1", word: "wolfed", pos: "동사", meaning: "허겁지겁 먹었다", example: "They wolfed down the peanut butter and grape jam sandwiches.", base: { word: "wolf", meaning: "허겁지겁 먹다", form: "과거형" } },
+  { chapter: "Chapter 1", word: "meant", pos: "동사", meaning: "의도된", example: "'Maybe there's a clue about who they're really meant for.'", base: { word: "mean", meaning: "의도하다", form: "과거분사형" } },
+  { chapter: "Chapter 1", word: "laid", pos: "동사", meaning: "놓았다", example: "Dink opened the envelopes, pulled out the four notes, and laid them side by side.", base: { word: "lay", meaning: "놓다", form: "과거형" } },
+  { chapter: "Chapter 1", word: "Neptune", pos: "명사", meaning: "해왕성", example: "'Maybe they're alien kidnappers from Neptune and...'" },
+];
