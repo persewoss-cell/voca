@@ -178,4 +178,11 @@ const EMPTY_ENVELOPE_VOCAB_DATA = [
   { chapter: "Chapter 9", word: "split", pos: "동사", meaning: "나누다", example: "'They planned to sell the stamp, then split the fifty thousand dollars.'" },
   { chapter: "Chapter 9", word: "records", pos: "명사", meaning: "전과 기록들", example: "'They both have records with the police,' Officer Fallon said.", base: { word: "record", meaning: "전과 기록", form: "복수형" } },
   { chapter: "Chapter 9", word: "innocent", pos: "형용사", meaning: "무고한, 결백한", example: "In case anyone opened the envelopes, they had to look innocent." },
+  { chapter: "Chapter 9", word: "copied", pos: "동사", meaning: "베껴 적었다", example: "Otto broke his glasses and copied down the zip code for Green Lawn, Connecticut, instead of Green Lawn, Colorado.", base: { word: "copy", meaning: "베껴 적다", form: "과거형" } },
+  { chapter: "Chapter 9", word: "zip code", pos: "표현", meaning: "우편번호", example: "Otto broke his glasses and copied down the zip code for Green Lawn, Connecticut, instead of Green Lawn, Colorado." },
+  { chapter: "Chapter 9", word: "Connecticut", pos: "명사", meaning: "코네티컷(주 이름)", example: "Otto broke his glasses and copied down the zip code for Green Lawn, Connecticut, instead of Green Lawn, Colorado." },
+  { chapter: "Chapter 9", word: "instead", pos: "부사", meaning: "대신에", example: "Otto broke his glasses and copied down the zip code for Green Lawn, Connecticut, instead of Green Lawn, Colorado." },
+  { chapter: "Chapter 9", word: "commotion", pos: "명사", meaning: "소동, 소란", example: "'Mercy!' Clementine said. 'All this commotion over a tiny piece of paper!'" },
+  { chapter: "Chapter 9", word: "safer", pos: "형용사", meaning: "더 안전한", example: "'Can you find a safer hiding place?'" },
+  { chapter: "Chapter 9", word: "fortune", pos: "명사", meaning: "재산, 큰돈", example: "The kids walked home, talking about finding a fortune in a vacuum cleaner." },
 ];
