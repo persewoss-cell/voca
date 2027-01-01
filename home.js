@@ -122,4 +122,48 @@
   }
 
   render();
+
+  // 앱 설치 버튼: 지원 브라우저에서는 네이티브 설치창을, 그 외에는 안내 메시지를 띄운다
+  const installBtn = document.getElementById("install-app-btn");
+  let deferredInstallPrompt = null;
+
+  function isStandalone() {
+    return (
+      window.matchMedia("(display-mode: standalone)").matches ||
+      window.navigator.standalone === true
+    );
+  }
+
+  if (installBtn) {
+    if (isStandalone()) {
+      installBtn.hidden = true;
+    }
+
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      installBtn.hidden = false;
+    });
+
+    window.addEventListener("appinstalled", () => {
+      deferredInstallPrompt = null;
+      installBtn.hidden = true;
+    });
+
+    installBtn.addEventListener("click", async () => {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        const choice = await deferredInstallPrompt.userChoice;
+        deferredInstallPrompt = null;
+        if (choice.outcome === "accepted") installBtn.hidden = true;
+        return;
+      }
+      const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+      if (isIOS) {
+        alert('Safari 하단의 공유 버튼을 누른 뒤 "홈 화면에 추가"를 선택해주세요.');
+      } else {
+        alert('브라우저 메뉴에서 "앱 설치" 또는 "홈 화면에 추가"를 선택해주세요.');
+      }
+    });
+  }
 })();

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>하윤이의 단어장</title>
-<link rel="stylesheet" href="style.css?v=18">
+<link rel="stylesheet" href="style.css?v=19">
 <link rel="icon" href="favicon.png?v=1" type="image/png">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -17,6 +17,7 @@
 <body>
   <div class="home-screen">
     <h1 class="home-title"><img src="icon.png?v=1" alt="" class="home-title-icon">하윤이의 단어장</h1>
+    <button id="install-app-btn" class="install-app-btn" type="button">📲 앱 설치</button>
     <div id="book-list" class="book-list">
       <div class="book-row static">
         <a class="book-btn" href="isadora-moon.html">Isadora Moon</a>
@@ -62,7 +63,7 @@
     </div>
   </div>
 
-  <script src="home.js?v=17"></script>
+  <script src="home.js?v=18"></script>
 <script>
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => navigator.serviceWorker.register("sw.js"));
