@@ -46,6 +46,30 @@ body {
   flex-shrink: 0;
 }
 
+.install-app-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  background: white;
+  color: var(--pink-dark);
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.1s ease;
+}
+
+.install-app-btn:hover {
+  transform: translateY(-2px);
+}
+
+.install-app-btn:active {
+  transform: scale(0.96);
+}
+
 .book-list {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
